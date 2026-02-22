@@ -279,22 +279,6 @@ serde = "1.0"             # Serialization
 serde_json = "1.0"        # JSON metadata
 ```
 
-## Roadmap
-
-- [x] Symmetric linear quantization (per-tensor)
-- [x] Asymmetric quantization
-- [x] Per-channel quantization
-- [x] CLI tool
-- [x] Basic inference engine
-- [ ] Activation quantization
-- [ ] Dynamic quantization (runtime calibration)
-- [ ] Quantization-Aware Training (QAT)
-- [ ] Mixed-precision quantization
-- [ ] Optimized INT8 matmul kernel
-- [ ] Support for ONNX/SafeTensors formats
-- [ ] Model-specific calibration
-- [ ] Advanced algorithms (GPTQ, AWQ, SmoothQuant)
-
 ## Learning Resources
 
 ### Papers Implemented
@@ -308,16 +292,6 @@ serde_json = "1.0"        # JSON metadata
 - [llama.cpp](https://github.com/ggerganov/llama.cpp) - LLM quantization and inference
 - [GPTQ](https://github.com/IST-DASLab/gptq) - GPT quantization
 - [TensorRT](https://developer.nvidia.com/tensorrt) - NVIDIA's inference optimizer
-
-## Contributing
-
-This is a learning project, but contributions are welcome! Areas for improvement:
-
-- [ ] Additional quantization algorithms
-- [ ] Better model format support
-- [ ] Visualization tools for weight distributions
-- [ ] More comprehensive benchmarks
-- [ ] Documentation improvements
 
 ## Testing
 
